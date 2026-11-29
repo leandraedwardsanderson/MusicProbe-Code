@@ -1,0 +1,8 @@
+{
+  "name": "Remix MusicProbe",
+  "description": "An interactive newspaper-styled music artist dossier, credible news digest, and streaming discovery platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
